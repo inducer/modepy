@@ -82,7 +82,7 @@ class ClenshawCurtisQuadrature(Quadrature):
         `DOI <https://doi.org/10.1007/s10543-006-0045-4>`__
     """
 
-    def __init__(self, N: int, force_dim_axis: bool = False) -> None:  # ruff:ignore[invalid-argument-name]
+    def __init__(self, N: int, force_dim_axis: bool = False) -> None:  # ruff:ignore[non-lowercase-parameter-name]
         if not force_dim_axis:
             from warnings import warn
             warn("setting 'force_dim_axis' to 'False' is deprecated and "
@@ -162,7 +162,7 @@ class FejerQuadrature(Quadrature):
     """
 
     def __init__(self,
-                 N: int,  # ruff:ignore[invalid-argument-name]
+                 N: int,  # ruff:ignore[non-lowercase-parameter-name]
                  kind: int = 1,
                  force_dim_axis: bool = False) -> None:
         if not force_dim_axis:

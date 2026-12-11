@@ -86,13 +86,13 @@ extend-select = [
 ]
 extend-ignore = [
     "complex-structure",
-    "error-suffix-on-exception-name",
+    "exception-class-without-error-suffix",
     "missing-whitespace-around-arithmetic-operator",
     "module-import-not-at-top-of-file",
     "multiple-spaces-after-comma",
     "multiple-spaces-before-operator",
     "non-empty-init-module",
-    "pytest-parameter-with-default-argument",
+    "pytest-parameter-with-default-value",
     "tab-after-comma",
     "type-check-without-type-error",
 ]
@@ -105,8 +105,8 @@ multiline-quotes = "double"
 
 [tool.ruff.lint.per-file-ignores]
 "modepy/quadrature/jaskowiec_sukumar_tet_data.py" = ["whitespace-before-close-bracket", "whitespace-before-punctuation"]
-"modepy/test/test_*.py" = ["exec-builtin"]
-"doc/conf.py" = ["exec-builtin"]
+"modepy/test/test_*.py" = ["exec"]
+"doc/conf.py" = ["exec"]
 
 [tool.ruff.lint.isort]
 combine-as-imports = true
