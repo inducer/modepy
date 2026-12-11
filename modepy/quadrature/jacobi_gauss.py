@@ -78,7 +78,7 @@ class JacobiGaussQuadrature(Quadrature):
     """
 
     def __init__(self,
-            alpha: float, beta: float, N: int,                  # ruff:ignore[invalid-argument-name]
+            alpha: float, beta: float, N: int,                  # ruff:ignore[non-lowercase-parameter-name]
             backend: str | None = None,
             force_dim_axis: bool = False) -> None:
         r"""
@@ -124,7 +124,7 @@ class JacobiGaussQuadrature(Quadrature):
 
     @staticmethod
     def compute_weights_and_nodes(
-            N: int, alpha: float, beta: float,  # ruff:ignore[invalid-argument-name]
+            N: int, alpha: float, beta: float,  # ruff:ignore[non-lowercase-parameter-name]
             ) -> tuple[ArrayF, ArrayF]:
         """
         :arg N: order of the Gauss quadrature (the order of exactly
@@ -208,7 +208,7 @@ class LegendreGaussQuadrature(JacobiGaussQuadrature):
     """
 
     def __init__(self,
-                 N: int,  # ruff:ignore[invalid-argument-name]
+                 N: int,  # ruff:ignore[non-lowercase-parameter-name]
                  backend: str | None = None,
                  force_dim_axis: bool = False) -> None:
         super().__init__(
@@ -229,7 +229,7 @@ class ChebyshevGaussQuadrature(JacobiGaussQuadrature):
     """
 
     def __init__(self,
-                 N: int,  # ruff:ignore[invalid-argument-name]
+                 N: int,  # ruff:ignore[non-lowercase-parameter-name]
                  kind: int = 1,
                  backend: str | None = None,
                  force_dim_axis: bool = False) -> None:
@@ -253,7 +253,7 @@ class GaussGegenbauerQuadrature(JacobiGaussQuadrature):
     """
 
     def __init__(self,
-                 alpha: float, N: int,  # ruff:ignore[invalid-argument-name]
+                 alpha: float, N: int,  # ruff:ignore[non-lowercase-parameter-name]
                  backend: str | None = None,
                  force_dim_axis: bool = False) -> None:
         super().__init__(
@@ -262,7 +262,7 @@ class GaussGegenbauerQuadrature(JacobiGaussQuadrature):
 
 
 def jacobi_gauss_lobatto_nodes(
-        alpha: float, beta: float, N: int,          # ruff:ignore[invalid-argument-name]
+        alpha: float, beta: float, N: int,          # ruff:ignore[non-lowercase-parameter-name]
         backend: str | None = None,
         force_dim_axis: bool = False) -> ArrayF:
     r"""Compute Gauss-Lobatto quadrature nodes associated with
@@ -298,7 +298,7 @@ def jacobi_gauss_lobatto_nodes(
 
 
 def legendre_gauss_lobatto_nodes(
-        N: int,                     # ruff:ignore[invalid-argument-name]
+        N: int,                     # ruff:ignore[non-lowercase-parameter-name]
         backend: str | None = None,
         force_dim_axis: bool = False) -> ArrayF:
     """Compute the Legendre-Gauss-Lobatto quadrature nodes.
@@ -325,7 +325,7 @@ class JacobiGaussLobattoQuadrature(Quadrature):
     """
 
     def __init__(self,
-            alpha: float, beta: float, N: int,  # ruff:ignore[invalid-argument-name]
+            alpha: float, beta: float, N: int,  # ruff:ignore[non-lowercase-parameter-name]
             *, backend: str | None = None,
             force_dim_axis: bool = False) -> None:
         nodes = jacobi_gauss_lobatto_nodes(alpha, beta, N, backend)
@@ -393,7 +393,7 @@ class JacobiGaussLobattoQuadrature(Quadrature):
 
 class LegendreGaussLobattoQuadrature(JacobiGaussLobattoQuadrature):
     def __init__(
-                self, N, *, backend: str | None = None,  # ruff:ignore[invalid-argument-name]
+                self, N, *, backend: str | None = None,  # ruff:ignore[non-lowercase-parameter-name]
                 force_dim_axis: bool = False
             ) -> None:
         super().__init__(0, 0, N, backend=backend, force_dim_axis=force_dim_axis)
