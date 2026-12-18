@@ -97,7 +97,7 @@ def generate_witherden_vincent_quadrature_rules(outfile):
         )).replace('"', "")
 
     if outfile:
-        with open(outfile, "w") as fd:
+        with open(outfile, "w", encoding="utf-8") as fd:
             fd.write(txt)
     else:
         print(txt)

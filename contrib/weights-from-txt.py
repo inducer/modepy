@@ -4,7 +4,7 @@ from __future__ import annotations
 import sys
 
 
-with open(sys.argv[1]) as inf:
+with open(sys.argv[1], encoding="utf-8") as inf:
     lines = [ln.strip() for ln in inf if ln.strip()]
 
 rule_name = sys.argv[2]
