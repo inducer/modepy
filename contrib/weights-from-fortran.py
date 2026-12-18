@@ -12,7 +12,7 @@ ENTRY_LINE_RE = re.compile(r"^[0-9* ]{6,6}\s*([- +,.deDE0-9]+)/?\s*$")
 import sys
 
 
-with open(sys.argv[1]) as inf:
+with open(sys.argv[1], encoding="utf-8") as inf:
     lines = inf.readlines()
 
 rule_name = sys.argv[2]

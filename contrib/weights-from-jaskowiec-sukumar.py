@@ -103,7 +103,7 @@ def generate_jaskowiec_sukumar_quadrature_rules(
         )
 
     if outfile:
-        with open(outfile, "w") as fd:
+        with open(outfile, "w", encoding="utf-8") as fd:
             fd.write(txt)
     else:
         print(txt)

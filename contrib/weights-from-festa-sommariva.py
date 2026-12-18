@@ -60,7 +60,7 @@ def generate_festa_sommariva_quadrature_rules(outfile):
             url=f"{_URL}",
             local_name=filename)
 
-    with open(filename) as fd:
+    with open(filename, encoding="utf-8") as fd:
         mfile = fd.read()
 
     # rules are hardcoded as part of a MATLAB file
@@ -104,7 +104,7 @@ def generate_festa_sommariva_quadrature_rules(outfile):
     txt = (_PYTHON_TEMPLATE % pformat(rules, width=80)).replace('"', "")
 
     if outfile:
-        with open(outfile, "w") as fd:
+        with open(outfile, "w", encoding="utf-8") as fd:
             fd.write(txt)
     else:
         print(txt)

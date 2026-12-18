@@ -8,7 +8,7 @@ import numpy as np
 
 class File:
     def __init__(self, fnam="out.pov", *items):
-        self.file = open(fnam, "w")  # ruff:ignore[open-file-without-context-manager]
+        self.file = open(fnam, "w", encoding="utf-8")  # ruff:ignore[open-file-without-context-manager]
         self.__indent = 0
         self.write(*items)
 
@@ -115,7 +115,7 @@ class Item:
             if i < len(self.opts):
                 self.opts[i] = val
 
-    def __getitem__(self, i, val):
+    def __getitem__(self, i):
         if i < len(self.args):
             return self.args[i]
         else:

@@ -43,7 +43,7 @@ def download_from_web_if_not_present(url: str, local_name: str | None = None) ->
     import ssl
 
     # FIXME: downloading from WOMERSLEY_*_URL gives an SSL error sometimes
-    context = ssl._create_unverified_context()
+    context = ssl._create_unverified_context()  # ruff: ignore[suspicious-unverified-context-usage]
 
     from importlib import metadata
 
